@@ -1,0 +1,19 @@
+{
+  "title": "Notes",
+  "allNotes": "All Notes",
+  "noNotes": "Notes is empty",
+  "edit": "Edit",
+  "del": "Delete",
+  "list": "List",
+  "grid": "Sheets",
+  "addNote": "Add Notes",
+  "changeNote": "Change Note",
+  "add": "Add",
+  "change": "Change",
+  "search": "Search",
+  "noteWasDel": "Note Was Delete",
+  "noteWasEdit": "Note Was Edit",
+  "noteWasAdded": "Note Was Added",
+  "error": "Too few characters",
+  "cansel": "Cansel"
+}
